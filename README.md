@@ -11,7 +11,6 @@ No internet. No cables. No app to install on the phone.
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-4-010101?style=flat-square&logo=socket.io&logoColor=white)
 ![Offline](https://img.shields.io/badge/works-100%25%20offline-c8ff3d?style=flat-square&labelColor=14121f)
 
-<img src="docs/screenshots/pairing-light.png" alt="LocalDrop pairing screen" width="720">
 
 </div>
 
