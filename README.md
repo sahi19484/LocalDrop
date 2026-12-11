@@ -43,11 +43,7 @@ It works in both directions (PC → phone and phone → PC), with several files 
 | **Accessible** | Keyboard friendly, labelled progress bars, reduced-motion support |
 | **Private by design** | No accounts, no analytics, no external requests, fonts and QR library bundled |
 
-<div align="center">
-<img src="docs/screenshots/transfers-dark.png" alt="Transfers in dark mode" width="560">
-&nbsp;
-<img src="docs/screenshots/phone.png" alt="Phone layout" width="170">
-</div>
+
 
 ## Download (end users)
 
